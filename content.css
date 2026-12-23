@@ -1,0 +1,89 @@
+/* Long-form guides share the homepage's blue, green and Jost visual system. */
+.hero-video-link{margin:20px 0 0!important;font-size:18px!important;font-weight:600}.hero-video-link a{color:#00518c;text-underline-offset:4px}.review-video-section{background:#f5f8fb;scroll-margin-top:90px}.review-video-section h2{text-align:center;color:#00518c;font-size:40px;line-height:1.2;margin-bottom:16px}.review-video-section>div>p{text-align:center;margin-bottom:28px}.review-video-section .video-grid{max-width:1000px}.review-video-section figcaption{padding:14px 20px}.review-video-section .video-frame video{background:#10151b}
+@media(max-width:1150px){.primary-nav{display:none}.site-header .bar>.btn{margin-left:auto}.menu-toggle{display:block}}
+@media(max-width:650px){.review-video-section h2{font-size:30px}.review-video-section{scroll-margin-top:72px}}
+.restored-image-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.85fr);gap:48px;align-items:center;margin-bottom:32px}.restored-image-row .guide-intro{margin:0}.restored-image{margin:0;overflow:hidden;border-radius:4px}.restored-image img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.restored-image-row--reverse .restored-image{order:-1}.product-label-section{background:#f5f8fb}.product-label-section img{width:100%;height:auto;border-radius:4px}.product-label-section a{display:block}
+@media(max-width:650px){.restored-image-row{grid-template-columns:1fr;gap:24px;margin-bottom:28px}.restored-image-row--reverse .restored-image{order:0}.product-label-section .guide-intro h2{font-size:29px}}
+.package-price{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 0 8px;color:#003b67}.package-price strong{font-size:52px;line-height:1.15;font-weight:700}.package-price span{font-size:17px}.package p.package-total{font-size:20px;margin:0 0 8px}.package p.package-shipping{font-size:17px;font-weight:600;color:#305d1a;margin:0 0 20px}
+.content-kicker{display:block;color:var(--blue);font-size:14px;font-weight:700;letter-spacing:1.6px;margin-bottom:12px}
+.guide-section{padding:48px 0}
+.guide-section:nth-of-type(even){background:#f5f8fb}
+.guide-intro{max-width:1000px;margin-bottom:30px}
+.guide-intro h2{font-size:36px;line-height:1.2;margin-bottom:20px}
+.guide-intro>p:last-child{margin-bottom:0}
+.guide-columns{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+.guide-columns h3{font-size:27px;line-height:1.3;margin-bottom:14px}
+.guide-columns p{font-size:21px}
+.guide-columns p:last-child{margin-bottom:0}
+.guide-callout{margin-top:32px;border-left:4px solid var(--blue);padding:24px 28px;background:#edf4fa}
+.guide-callout h3{font-size:25px;margin-bottom:12px}
+.guide-callout p{font-size:20px;margin-bottom:0}
+.ingredient-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px}
+.ingredient-cards article{position:relative;border:1px solid #d8e2eb;padding:28px;background:white;border-radius:4px}
+.ingredient-cards article>span{display:block;color:var(--blue);font-weight:700;font-size:17px;margin-bottom:10px}
+.ingredient-cards h3{font-size:28px;margin-bottom:14px}
+.ingredient-cards p{font-size:20px;margin-bottom:18px}
+.ingredient-cards p:last-child{margin:0}
+.table-wrap{max-width:100%;overflow-x:auto;border:1px solid #d9e3ec;border-radius:4px}
+.table-wrap table{border-collapse:collapse;width:100%;font-size:18px;text-align:left;background:white}
+.table-wrap caption{text-align:left;font-size:16px;font-weight:600;color:#485b6c;padding:16px 20px;background:#edf4fa}
+.table-wrap th,.table-wrap td{padding:16px 20px;border-bottom:1px solid #d9e3ec;vertical-align:top}
+.table-wrap thead th{background:var(--blue);color:white;font-weight:600}
+.table-wrap tbody tr:last-child td{border-bottom:0}
+.comparison-notes{margin-top:32px}
+.review-promo{background:#edf4fa;padding:48px 0}
+.review-promo>.container{display:flex;align-items:center;gap:42px;justify-content:space-between}
+.review-promo>.container>div{max-width:850px}
+.review-promo h2{font-size:36px;line-height:1.2;margin-bottom:20px}
+.review-promo p{font-size:21px;margin-bottom:18px}
+.review-promo p:last-child{margin:0}
+.review-promo .btn{flex-shrink:0;font-size:18px}
+.primary-nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:7px}
+.review-hero{padding:38px 0 46px;background:#edf4fa}
+.review-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:50px;align-items:center}
+.breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:16px;color:#5b6b79;margin-bottom:25px}
+.breadcrumbs a{text-decoration:none}
+.breadcrumbs a:hover{text-decoration:underline}
+.review-hero h1{font-size:46px;line-height:1.15;letter-spacing:-.6px;margin-bottom:22px}
+.review-hero p{font-size:22px;line-height:1.5;margin-bottom:24px;max-width:750px}
+.review-hero img{width:100%;height:auto;max-height:370px;object-fit:contain}
+.review-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:24px;font-size:15px;color:#4a6275}
+.review-hero .btn{font-size:18px}
+.review-layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:56px;align-items:start;padding-top:48px;padding-bottom:48px}
+.review-sidebar{position:sticky;top:104px;min-width:0}
+.sidebar-inner{max-height:calc(100vh - 130px);overflow-y:auto;padding-right:10px;padding-bottom:8px;scrollbar-width:thin}
+.sidebar-inner nav{display:flex;flex-direction:column;border-top:1px solid #d9e3ec;margin-top:16px;margin-bottom:24px}
+.sidebar-inner nav a{display:block;border-bottom:1px solid #e7edf3;font-size:16px;text-decoration:none;padding:10px 0;color:#334c60;line-height:1.35}
+.sidebar-inner nav a:hover{color:var(--blue);text-decoration:underline}
+.sidebar-inner .btn{font-size:15px;padding:10px 12px;width:100%}
+.sidebar-video-link{display:block;font-size:15px;margin-top:14px;text-align:center}
+.review-article{min-width:0;max-width:900px;font-size:20px;line-height:1.7}
+.review-article>section{padding:0 0 36px;margin:0 0 36px;border-bottom:1px solid #dce6ee;scroll-margin-top:110px}
+.review-article>section:last-child{margin-bottom:0;padding-bottom:0;border-bottom:0}
+.review-article h2{font-size:32px;line-height:1.2;margin-bottom:24px;color:var(--blue)}
+.review-article h3{font-size:25px;line-height:1.35;margin-top:30px;margin-bottom:16px}
+.review-article p{margin-bottom:22px}
+.review-article section>p:last-child{margin-bottom:0}
+.review-article ul{margin:0 0 24px;padding-left:24px}
+.review-article li{margin-bottom:10px}
+.review-article a{text-underline-offset:3px}
+.review-article .faq-item{padding:0;border-bottom-color:#dce6ee}
+.review-article .faq-item summary{font-size:20px;line-height:1.4;gap:18px;padding:19px 0}
+.review-article .faq-answer{padding-right:0}
+.review-article .faq-answer p{font-size:19px;line-height:1.65;margin-bottom:20px}
+.review-pros-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0 0 24px}
+.review-pros-grid>div{background:#edf4fa;padding:24px;border-radius:4px}
+.review-pros-grid>div:last-child{background:#f5f6f7}
+.review-pros-grid h3{font-size:22px;margin:0 0 20px}
+.review-pros-grid ul{font-size:18px;margin:0;padding-left:20px}
+.review-pros-grid li:last-child{margin-bottom:0}
+.review-article .source-list{font-size:17px;overflow-wrap:anywhere}
+.editorial-note{font-size:16px;padding:20px;background:#f2f6fa;border-left:3px solid var(--blue)}
+.review-bottom-cta{background:#edf4fa;padding:40px 0}
+.review-bottom-cta>.container{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.review-bottom-cta h2{font-size:32px;margin-bottom:12px}
+.review-bottom-cta p{font-size:20px;margin:0;max-width:740px}
+.review-bottom-cta .btn{flex-shrink:0;font-size:18px}
+@media(max-width:1100px){.primary-nav{gap:20px}.review-layout{grid-template-columns:215px minmax(0,1fr);gap:35px}.review-hero-grid{grid-template-columns:minmax(0,1fr) 250px;gap:30px}.review-hero h1{font-size:40px}.review-promo>.container{flex-direction:column;align-items:flex-start}.review-promo>.container>div{max-width:none}.review-pros-grid{grid-template-columns:1fr}}
+@media(max-width:980px){.primary-nav{display:none}.site-header .bar>.btn{margin-left:auto}.menu-toggle{display:block}.review-layout{grid-template-columns:1fr;gap:34px}.review-sidebar{position:static}.sidebar-inner{max-height:none;padding:24px;background:#f4f8fb;border:1px solid #dce6ee;border-radius:4px}.sidebar-inner nav{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-bottom:20px}.sidebar-inner .btn{width:auto}.sidebar-video-link{display:inline-block;margin-left:16px}.review-article{max-width:none}.review-bottom-cta>.container{flex-direction:column;align-items:flex-start}}
+@media(max-width:650px){.guide-section{padding:32px 0}.guide-intro h2,.review-promo h2{font-size:29px}.guide-columns,.ingredient-cards{grid-template-columns:1fr;gap:26px}.guide-columns h3{font-size:25px}.guide-columns p{font-size:20px}.guide-callout{padding:20px;margin-top:26px}.guide-callout h3{font-size:23px}.guide-callout p{font-size:19px}.ingredient-cards article{padding:22px}.ingredient-cards h3{font-size:25px}.ingredient-cards p{font-size:19px}.table-wrap table{min-width:560px;font-size:17px}.table-wrap th,.table-wrap td{padding:12px 16px}.review-promo{padding:32px 0}.review-promo>.container{gap:26px}.review-promo p{font-size:20px}.review-promo .btn{width:100%}.review-hero{padding:22px 0 30px}.review-hero-grid{grid-template-columns:1fr;gap:28px}.review-hero h1{font-size:34px;line-height:1.15;letter-spacing:-.3px}.review-hero p{font-size:20px}.review-hero img{max-height:260px;width:270px;margin:auto}.breadcrumbs{margin-bottom:22px}.review-meta{font-size:14px;gap:7px 15px}.review-layout{padding-top:28px;padding-bottom:28px;gap:30px}.sidebar-inner{padding:18px}.sidebar-inner nav{gap:0 16px}.sidebar-inner nav a{font-size:14px;padding:9px 0}.sidebar-inner .btn{font-size:14px;width:100%}.sidebar-video-link{display:block;margin:14px 0 0}.review-article{font-size:19px;line-height:1.7}.review-article>section{padding-bottom:28px;margin-bottom:28px;scroll-margin-top:92px}.review-article h2{font-size:28px;margin-bottom:20px}.review-article h3{font-size:23px}.review-pros-grid{gap:18px}.review-pros-grid>div{padding:20px}.review-bottom-cta{padding:30px 0}.review-bottom-cta h2{font-size:28px}.review-bottom-cta .btn{width:100%;font-size:17px}.review-article .faq-item summary{font-size:19px}}
